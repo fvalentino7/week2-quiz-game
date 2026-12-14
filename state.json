@@ -1,0 +1,55 @@
+{
+  "quizzes": [
+    {
+      "question": "Which protocol is stateless and commonly used for web communication?",
+      "choices": [
+        "FTP",
+        "HTTP",
+        "SSH",
+        "SMTP"
+      ],
+      "answer": 2
+    },
+    {
+      "question": "What does SQL stand for?",
+      "choices": [
+        "Structured Query Language",
+        "Simple Query Logic",
+        "System Question Language",
+        "Standard Queue List"
+      ],
+      "answer": 1
+    },
+    {
+      "question": "Which Git command creates a new branch and switches to it immediately?",
+      "choices": [
+        "git branch -m",
+        "git merge -b",
+        "git checkout -b",
+        "git pull -b"
+      ],
+      "answer": 3
+    },
+    {
+      "question": "Which Python data type is immutable?",
+      "choices": [
+        "list",
+        "dict",
+        "set",
+        "tuple"
+      ],
+      "answer": 4
+    },
+    {
+      "question": "What HTTP status code indicates a resource was not found?",
+      "choices": [
+        "200",
+        "301",
+        "404",
+        "500"
+      ],
+      "answer": 3
+    }
+  ],
+  "best_score": null
+}
