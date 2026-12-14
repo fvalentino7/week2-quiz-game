@@ -96,7 +96,31 @@ class QuizGame:
         print("========================================")
 
     def play_quiz(self) -> None:
-        print("\n[Play Quiz] Feature coming soon...")
+        if not self.quizzes:
+            print("\nNo quizzes available. Please add a quiz first.")
+            return
+
+        score = 0
+        total = len(self.quizzes)
+        print(f"\n--- Starting Quiz ({total} Questions) ---")
+
+        for idx, quiz in enumerate(self.quizzes, start=1):
+            quiz.display(number=idx)
+            user_ans = self.get_valid_int("Your answer (1-4): ", 1, 4)
+            if quiz.check_answer(user_ans):
+                print("Correct!")
+                score += 1
+            else:
+                correct_text = quiz.choices[quiz.answer - 1]
+                print(f"Wrong! The correct answer is {quiz.answer}. {correct_text}")
+
+        print("\n========================================")
+        print(f" Quiz Finished! Score: {score} / {total}")
+        if self.best_score is None or score > self.best_score:
+            self.best_score = score
+            self.save_state()
+            print(f" New Best Score: {self.best_score}!")
+        print("========================================")
 
     def add_quiz(self) -> None:
         print("\n[Add Quiz] Feature coming soon...")
