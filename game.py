@@ -123,7 +123,18 @@ class QuizGame:
         print("========================================")
 
     def add_quiz(self) -> None:
-        print("\n[Add Quiz] Feature coming soon...")
+        print("\n--- Add New Quiz ---")
+        question = self.get_non_empty_text("Enter question: ")
+        choices = []
+        for i in range(1, 5):
+            choice = self.get_non_empty_text(f"Enter choice {i}: ")
+            choices.append(choice)
+        answer = self.get_valid_int("Enter correct answer number (1-4): ", 1, 4)
+
+        new_quiz = Quiz(question=question, choices=choices, answer=answer)
+        self.quizzes.append(new_quiz)
+        self.save_state()
+        print("New quiz added and saved to state.json!")
 
     def show_quiz_list(self) -> None:
         print("\n[Quiz List] Feature coming soon...")
