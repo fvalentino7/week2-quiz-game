@@ -25,12 +25,14 @@ I chose **IT & Software Development Basics** because core concepts such as HTTP 
 ## 5. File Structure
 ```text
 week2-quiz-game/
-├── main.py       # Entry point and global safe-exit handler (Ctrl+C / EOFError)
-├── quiz.py       # Quiz class definition and 5 default IT quiz questions
-├── game.py       # QuizGame class handling menu flow, validation, and JSON file I/O
-├── state.json    # UTF-8 JSON file storing quizzes and best_score
-├── .gitignore    # Excludes Python bytecode cache (__pycache__/)
-└── README.md     # Project documentation
+├── docs/
+│   └── screenshots/  # Development, execution, and Git graph screenshots
+├── main.py           # Entry point and global safe-exit handler (Ctrl+C / EOFError)
+├── quiz.py           # Quiz class definition and 5 default IT quiz questions
+├── game.py           # QuizGame class handling menu flow, validation, and JSON file I/O
+├── state.json        # UTF-8 JSON file storing quizzes and best_score
+├── .gitignore        # Excludes Python bytecode cache (__pycache__/)
+└── README.md         # Project documentation
 ```
 
 ## 6. Data File Description (`state.json`)
@@ -53,5 +55,22 @@ week2-quiz-game/
   ],
   "best_score": 5
 }
-``` 
-Verified via repository clone and pull workflow. 
+```
+
+## 7. Screenshots
+
+### Development Environment
+![Development Environment](docs/screenshots/dev_environment.png)
+
+### Program Execution (Play, Add, List, Score, Exit)
+![Play Quiz Start](docs/screenshots/program_1.png)
+![Play Quiz Score](docs/screenshots/program_2.png)
+![Add Quiz and List](docs/screenshots/program_3.png)
+![Quiz List Complete](docs/screenshots/program_4.png)
+![Check Score and Exit](docs/screenshots/program_5.png)
+
+### Git Commit History & Branch Graph
+![Git Log Graph](docs/screenshots/git_graph.png)
+
+---
+Verified via repository clone and pull workflow.
