@@ -137,8 +137,16 @@ class QuizGame:
         print("New quiz added and saved to state.json!")
 
     def show_quiz_list(self) -> None:
-        print("\n[Quiz List] Feature coming soon...")
+        if not self.quizzes:
+            print("\nNo quizzes available.")
+            return
 
+        print(f"\n--- Saved Quizzes ({len(self.quizzes)}) ---")
+        for idx, quiz in enumerate(self.quizzes, start=1):
+            print(f"{idx}. {quiz.question}")
+            for c_idx, choice in enumerate(quiz.choices, start=1):
+                marker = " [Answer]" if c_idx == quiz.answer else ""
+                print(f"     {c_idx}) {choice}{marker}")
     def check_score(self) -> None:
         print("\n[Check Score] Feature coming soon...")
 
