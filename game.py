@@ -148,7 +148,11 @@ class QuizGame:
                 marker = " [Answer]" if c_idx == quiz.answer else ""
                 print(f"     {c_idx}) {choice}{marker}")
     def check_score(self) -> None:
-        print("\n[Check Score] Feature coming soon...")
+        print("\n--- Best Score ---")
+        if self.best_score is None:
+            print("No quiz has been played yet.")
+        else:
+            print(f"Your current best score is: {self.best_score}")
 
     def run(self) -> None:
         while True:
